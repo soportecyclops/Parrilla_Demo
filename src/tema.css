@@ -58,3 +58,7 @@ h2{letter-spacing:-.015em}
 .corte__lectura li{grid-template-columns:minmax(0,7rem) minmax(0,1fr)}.corte__lectura em{white-space:normal}
 .ficha h3{font:700 1.2rem var(--tit)}
 @media (max-width:40rem){.renglon__linea{flex-wrap:wrap;gap:.3rem 1rem}.renglon__puntos{display:none}.renglon__precio{white-space:normal;text-align:left;max-width:100%}.renglon__precio small{display:block;white-space:normal}}
+
+.golpe--fantasma,.golpe--fantasma:hover{color:var(--crudo)}
+
+h1{font-size:clamp(2rem,min(5.4vw,9.4vh),5.2rem)!important}
