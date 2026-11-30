@@ -1,34 +1,18 @@
-# Parrilla Don Ciro — carne a la brasa
+# Parrilla Don Ciro — demo de parrilla / restaurante
 
-Demo de rubro **parrilla** para el catálogo de Soporte Cyclops.
-El negocio es ficticio: el nombre, la dirección y el teléfono no corresponden
-a ningún comercio real.
+Demo de [Soporte Cyclops](https://www.soportecyclops.com.ar). Negocio ficticio. Vite + three.js + GSAP (ScrollTrigger, SplitText, DrawSVG) + Lenis.
 
-Publicada en https://www.soportecyclops.com.ar/demos/
+- **La parrilla en 3D**: brasas de quebracho que respiran, llamas y chispas en GPU y un bife que se hace con el scroll.
+- **Armá tu parrillada**: comensales + apetito + entradas → cortes de la carta, kilos y total aproximado, con la mesa ya reservada.
+- **Reserva de mesa** con cantidad de personas, horarios de almuerzo y cena (de ejemplo) y estado abierto/cerrado con horario cortado.
+- Mapa de Google, degradación sin JS / sin WebGL / con movimiento reducido.
 
-## Decisiones de diseño
+## Uso
 
-- **Paleta:** marrón quemado, rojo brasa y crema
-- **Tipografía:** Zilla Slab + Karla
-- **Radio:** 10px
-- **Sin fotografías:** la página está resuelta con tipografía, color y
-  composición. Cuando haya fotos del cliente, los lugares naturales son el
-  hero y la sección de contenido principal.
+```
+npm install
+npm run dev
+npm run build
+```
 
-Cada demo del catálogo tiene paleta, tipografía, radio y ritmo de espaciado
-propios. No comparten andamio: el argumento de venta es que ninguna se
-parece a la otra, así que el código tampoco.
-
-## Estructura
-
-- `index.html` — una sola página
-- `style.css` — tokens propios en `:root`, sin dependencias
-- `main.js` — menú móvil y validación del formulario con el error al lado
-  del campo, estado "enviando" y mensaje de éxito
-- `favicon.svg`
-
-## Accesibilidad
-
-Enlace para saltar al contenido, un solo `h1`, `:focus-visible` en todo lo
-enfocable, `:disabled` en los botones, área táctil de 44px,
-`prefers-reduced-motion` y cero desborde horizontal a 390px.
+Los precios son los de la carta de ejemplo (noviembre). La disponibilidad es de ejemplo.
