@@ -20,7 +20,7 @@ h2{font-size:clamp(1.9rem,4.4vw,3.6rem)!important}
 h1{letter-spacing:-.01em;line-height:.98}
 h2{letter-spacing:-.015em}
 .dato,.rotulo,.chapa,.estado,.libre,.golpe,.pasos li,.nota,.chip span,.hud,.tiempos__cuenta,.saltar{font-family:var(--dato);font-weight:600}
-.golpe,.chip input:checked+span,.rutas .turno,.ir-al-grano{color:#fff7ec}
+.golpe,.chip input:checked+span,.rutas .turno,.ir-al-grano{color:#0f0806}
 .rutas .turno{background:var(--senal)}
 .chip input:checked+span{background:var(--senal);border-color:var(--senal)}
 .avatar{color:#0f0806;font-family:var(--tit);font-weight:600}
@@ -61,4 +61,4 @@ h2{letter-spacing:-.015em}
 
 .golpe--fantasma,.golpe--fantasma:hover{color:var(--crudo)}
 
-h1{font-size:clamp(2rem,min(5.4vw,9.4vh),5.2rem)!important}
+h1{font-size:clamp(2rem,min(5.4vw,8vh),5.2rem)!important}
