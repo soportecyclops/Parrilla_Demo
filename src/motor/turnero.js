@@ -50,6 +50,7 @@ export function crearTurnero(cfg) {
 
   function pasoServicio() {
     const fs = el('fieldset', { class: 'opciones' }, [el('legend', { class: 'sr-solo', text: 'Servicio' })]);
+    if (!est.serv && T.SERV.length) est.serv = T.SERV[0].id;
     const sig = el('button', { type: 'button', class: 'golpe', text: hayEq ? 'Elegir ' + (cfg.equipo.rotulo || 'profesional').toLowerCase() : 'Elegir fecha y hora', on: { click: () => { if (est.serv) ir(1); } } });
     if (!est.serv) sig.disabled = true;
     T.SERV.forEach((s) => fs.appendChild(opcion('serv', 'serv-' + s.id, s.id, s.n, T.precio(s) + ' · ' + s.d, est.serv === s.id, false, () => {
